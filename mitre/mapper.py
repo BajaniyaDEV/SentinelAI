@@ -83,3 +83,6 @@ def get_mitre_mapping(alert_type: str):
             ]
         }
     )
+    # The detectors name their alerts differently, so point those names at the same entries.
+MITRE_MAPPINGS["SUCCESS_AFTER_FAILURES"] = MITRE_MAPPINGS["LOGIN_AFTER_FAILURES"]
+MITRE_MAPPINGS["SUSPICIOUS_IP"] = MITRE_MAPPINGS["SUSPICIOUS_PUBLIC_IP"]
